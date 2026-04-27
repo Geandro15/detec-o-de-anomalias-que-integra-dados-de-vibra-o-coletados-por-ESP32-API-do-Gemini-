@@ -1,0 +1,1 @@
+# detec-o-de-anomalias-que-integra-dados-de-vibra-o-coletados-por-ESP32-API-do-Gemini-
